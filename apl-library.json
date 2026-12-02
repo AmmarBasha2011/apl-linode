@@ -1,0 +1,20 @@
+{
+  "name": "linode",
+  "package": "linode-api4",
+  "version": "1.0.0",
+  "title": "مكتبة linode — لينود للغة APL",
+  "description": "لينود. كلمات عربية للغة APL تلف حزمة linode_api4.",
+  "entry": "linode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "linode-api4"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "linode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-linode"
+}
